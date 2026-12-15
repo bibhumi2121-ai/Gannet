@@ -100,8 +100,7 @@ st.markdown(
 
 st.markdown(
     '<div class="sub-title">'
-    'Machine Learning-Based Compressive Strength Prediction '
-    'for RAP-Based Concrete'
+    'Experimental Testing and Metaheuristic Optimization with Explainable AI for Predicting the Compressive Strength of RAP-stabilized Concrete'
     '</div>',
     unsafe_allow_html=True
 )
@@ -321,6 +320,5 @@ st.markdown("""
     <div>Developed by</div>
     <strong>Dr. Bibhu Prasad Mishra</strong>
     <br>
-    Experimental Testing and Metaheuristic Optimization with Explainable AI for Predicting the Compressive Strength of RAP-stabilized Concrete
-</div>
+    </div>
 """, unsafe_allow_html=True)
