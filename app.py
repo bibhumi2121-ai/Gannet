@@ -29,7 +29,7 @@ if not MODEL_PATH.exists():
 model = joblib.load(MODEL_PATH)
 metadata = json.loads(META_PATH.read_text(encoding="utf-8")) if META_PATH.exists() else {}
 
-tab1, tab2, tab3 = st.tabs(["Single prediction", "Batch prediction", "Model information"])
+tab1, tab2 = st.tabs(["Single prediction", "Batch prediction"])
 
 with tab1:
     st.subheader("Enter concrete mix proportions")
@@ -88,19 +88,3 @@ with tab2:
         except Exception as exc:
             st.error(f"Could not read or process the uploaded file: {exc}")
 
-with tab3:
-    st.subheader("Model and training information")
-    st.markdown("**Selected model:** Random Forest optimized using Golden Eagle Optimization (RF-GEO)")
-    st.markdown("**Target:** Actual compressive strength (MPa)")
-    st.markdown("**Inputs:** " + ", ".join(FEATURES))
-    if metadata:
-        a, b, c = st.columns(3)
-        a.metric("Training dataset rows", metadata.get("dataset_rows", "—"))
-        b.metric("Input variables", len(FEATURES))
-        c.metric("Test R²", f'{metadata.get("test_metrics", {}).get("R2", float("nan")):.3f}')
-        st.write("Optimized Random Forest parameters")
-        st.json(metadata.get("best_parameters", {}))
-        st.write("Held-out test metrics")
-        st.json(metadata.get("test_metrics", {}))
-        st.caption(metadata.get("data_note", ""))
-    st.warning("The reported metrics are specific to the supplied dataset and the documented train/test split. External validation on independent laboratory data is recommended before field or engineering use.")
