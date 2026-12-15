@@ -20,8 +20,6 @@ UNITS = {
 }
 
 st.title("RAP-Strength Predictor")
-st.caption("Machine-learning-based compressive strength prediction for RAP-based concrete")
-st.info("Research decision-support prototype. Predictions are model estimates, not a substitute for laboratory testing or applicable design standards.")
 
 if not MODEL_PATH.exists():
     st.error("The trained model is not available yet.")
@@ -35,7 +33,7 @@ tab1, tab2, tab3 = st.tabs(["Single prediction", "Batch prediction", "Model info
 
 with tab1:
     st.subheader("Enter concrete mix proportions")
-    st.write("Enter the nine input variables using the same units and definitions as the research dataset.")
+    st.write("Enter the nine input variables using the same units")
     with st.form("single_prediction"):
         cols = st.columns(3)
         values = {}
@@ -55,7 +53,7 @@ with tab1:
         row = pd.DataFrame([[values[f] for f in FEATURES]], columns=FEATURES)
         prediction = float(model.predict(row)[0])
         st.success(f"Predicted compressive strength: **{prediction:.2f} MPa**")
-        st.caption("This is a point prediction. Do not interpret it as a confidence interval or guaranteed test result.")
+        
 
 with tab2:
     st.subheader("Upload multiple concrete mix designs")
