@@ -321,6 +321,6 @@ st.markdown("""
     <div>Developed by</div>
     <strong>Dr. Bibhu Prasad Mishra</strong>
     <br>
-    RAP-Strength Predictor | Research Decision Support Tool
+    Experimental Testing and Metaheuristic Optimization with Explainable AI for Predicting the Compressive Strength of RAP-stabilized Concrete
 </div>
 """, unsafe_allow_html=True)
