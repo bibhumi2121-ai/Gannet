@@ -47,7 +47,7 @@ st.markdown("""
 <style>
     
 .block-container {
-    max-width: 1200px;
+    max-width: 600px;
     padding-top: 1rem;
     padding-bottom: 1rem;
     margin-left: auto;
@@ -56,7 +56,7 @@ st.markdown("""
 
 .main-title {
     text-align: left;
-    font-size: 30px;
+    font-size: 28px;
     font-weight: 750;
     color: #24527A;
     margin-bottom: 8px;
@@ -65,7 +65,7 @@ st.markdown("""
 
 .sub-title {
     text-align: left;
-    font-size: 16px;
+    font-size: 18px;
     font-weight: 500;
     color: #000000;
     margin-bottom: 25px;
@@ -75,7 +75,7 @@ st.markdown("""
     .footer {
         text-align: center;
         color: #777777;
-        font-size: 13px;
+        font-size: 16px;
         border-top: 1px solid #dddddd;
         padding-top: 15px;
         margin-top: 40px;
