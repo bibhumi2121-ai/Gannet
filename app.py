@@ -101,7 +101,7 @@ st.markdown(
 
 st.markdown(
     '<div class="sub-title">'
-    'Experimental Testing and Metaheuristic Optimization with Explainable AI for Predicting the Compressive Strength of RAP-stabilized Concrete'
+    'MK Diptikanta Rout, Bibhu Prasad Mishra, Sabyasachi Biswas and Deba Prakash Satapathy'
     '</div>',
     unsafe_allow_html=True
 )
