@@ -1,4 +1,3 @@
-#Experimental Testing and Metaheuristic Optimization with Explainable AI for Predicting the Compressive Strength of RAP-stabilized Concrete
 
 import json
 import streamlit as st
@@ -10,9 +9,19 @@ from pathlib import Path
 # --------------------------------------------------
 # PAGE CONFIGURATION
 # --------------------------------------------------
+APP_TITLE = (
+    "Experimental Testing and Metaheuristic Optimization with "
+    "Explainable AI for Predicting the Compressive Strength "
+    "of RAP-stabilized Concrete"
+)
+
+AUTHORS = (
+    "MK Diptikanta Rout, Bibhu Prasad Mishra, "
+    "Sabyasachi Biswas and Deba Prakash Satapathy"
+)
+
 st.set_page_config(
-    page_title="Experimental Testing and Metaheuristic Optimization with Explainable AI for Predicting the Compressive Strength of RAP-stabilized Concrete
-",
+    page_title=APP_TITLE,
     page_icon="🏗️",
     layout="centered",
     initial_sidebar_state="collapsed"
@@ -43,17 +52,18 @@ st.markdown("""
     }
 
     .main-title {
-        text-align: center;
+        text-align: left;
         font-size: 30px;
         font-weight: 750;
         color: #24527A;
         margin-bottom: 4px;
+        line-height: 1.25;
     }
 
     .sub-title {
-        text-align: center;
-        font-size: 14px;
-        color: #777777;
+        text-align: left;
+        font-size: 12px;
+        color: #000000;
         margin-bottom: 25px;
     }
 
@@ -84,6 +94,7 @@ st.markdown("""
             padding-left: 1rem;
             padding-right: 1rem;
         }
+
         .main-title {
             font-size: 25px;
         }
@@ -95,14 +106,12 @@ st.markdown("""
 # APPLICATION HEADER
 # --------------------------------------------------
 st.markdown(
-    '<div class="main-title">RAP-Strength Predictor</div>',
+    f'<div class="main-title">{APP_TITLE}</div>',
     unsafe_allow_html=True
 )
 
 st.markdown(
-    '<div class="sub-title">'
-    'MK Diptikanta Rout, Bibhu Prasad Mishra, Sabyasachi Biswas and Deba Prakash Satapathy'
-    '</div>',
+    f'<div class="sub-title">{AUTHORS}</div>',
     unsafe_allow_html=True
 )
 
@@ -321,5 +330,5 @@ st.markdown("""
     <div>Developed by</div>
     <strong>Dr. Bibhu Prasad Mishra</strong>
     <br>
-    </div>
+</div>
 """, unsafe_allow_html=True)
