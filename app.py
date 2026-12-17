@@ -45,27 +45,32 @@ UNITS = {
 # --------------------------------------------------
 st.markdown("""
 <style>
-    .block-container {
-        max-width: 780px;
-        padding-top: 2rem;
-        padding-bottom: 1rem;
-    }
+    
+.block-container {
+    max-width: 1200px;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    margin-left: auto;
+    margin-right: auto;
+}
 
-    .main-title {
-        text-align: left;
-        font-size: 30px;
-        font-weight: 750;
-        color: #24527A;
-        margin-bottom: 4px;
-        line-height: 1.25;
-    }
+.main-title {
+    text-align: left;
+    font-size: 30px;
+    font-weight: 750;
+    color: #24527A;
+    margin-bottom: 8px;
+    line-height: 1.25;
+}
 
-    .sub-title {
-        text-align: left;
-        font-size: 12px;
-        color: #000000;
-        margin-bottom: 25px;
-    }
+.sub-title {
+    text-align: left;
+    font-size: 16px;
+    font-weight: 500;
+    color: #000000;
+    margin-bottom: 25px;
+}
+
 
     .footer {
         text-align: center;
