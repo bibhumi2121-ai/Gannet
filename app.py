@@ -11,7 +11,8 @@ from pathlib import Path
 # PAGE CONFIGURATION
 # --------------------------------------------------
 st.set_page_config(
-    page_title="RAP-Strength Predictor",
+    page_title="Experimental Testing and Metaheuristic Optimization with Explainable AI for Predicting the Compressive Strength of RAP-stabilized Concrete
+",
     page_icon="🏗️",
     layout="centered",
     initial_sidebar_state="collapsed"
