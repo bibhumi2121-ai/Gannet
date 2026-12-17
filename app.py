@@ -47,7 +47,7 @@ st.markdown("""
 <style>
     
 .block-container {
-    max-width: 1800px;
+    max-width: 1200px;
     padding-top: 10rem;
     padding-bottom: 1rem;
     margin-left: auto;
