@@ -216,8 +216,6 @@ with tab1:
             )
 
             st.caption(
-                "The predicted value is a model estimate "
-                "and should be validated through laboratory testing."
             )
 
         except Exception as e:
